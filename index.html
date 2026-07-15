@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet & Voyage - Restaurant & Expériences</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand logo-text" href="#"><i class="fa-solid fa-utensils me-2 text-warning"></i>Gourmet Voyage</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase fw-bold fs-7">
+                    <li class="nav-item"><a class="nav-link active" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#formules">Formules</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#apropos">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="accueil" class="hero-section d-flex align-items-center justify-content-center text-center text-white">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content position-relative">
+            <span class="badge bg-warning text-dark mb-3 px-3 py-2 text-uppercase fw-bold">Une expérience unique</span>
+            <h1 class="display-3 fw-bold mb-3 font-title">Le Goût de l'Aventure</h1>
+            <p class="lead mb-4 max-w-600 mx-auto">Voyagez à travers des saveurs authentiques et découvrez des destinations culinaires d'exception préparées par nos grands chefs.</p>
+            <a href="#menu" class="btn btn-warning btn-lg px-4 py-3 fw-bold text-uppercase me-2 shadow">Découvrir le Menu</a>
+            <a href="#destinations" class="btn btn-outline-light btn-lg px-4 py-3 fw-bold text-uppercase shadow">Explorer les Circuits</a>
+        </div>
+    </header>
+
+    <section id="menu" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title font-title">Notre Menu Signature</h2>
+                <p class="text-muted">Des plats raffinés cuisinés avec des ingrédients frais et locaux.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-0 card-hover">
+                        <div class="position-relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" class="card-img-top card-img-height" alt="Steak de Boeuf">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-3 fs-6">Chef's Choice</span>
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                <h5 class="card-title fw-bold mb-0">Ribeye Steak</h5>
+                                <span class="text-warning fw-bold fs-5">34.00 €</span>
+                            </div>
+                            <p class="card-text text-muted flex-grow-1">Filet de bœuf grillé à la perfection, accompagné de légumes de saison rôtis et de notre sauce secrète au poivre vert.</p>
+                            <button class="btn btn-outline-dark w-100 mt-3 fw-bold">Commander</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-0 card-hover">
+                        <div class="position-relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" class="card-img-top card-img-height" alt="Salmon Salad">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                <h5 class="card-title fw-bold mb-0">Saumon d'Alaska</h5>
+                                <span class="text-warning fw-bold fs-5">28.00 €</span>
+                            </div>
+                            <p class="card-text text-muted flex-grow-1">Pavé de saumon sauvage saisi sur la peau, quinoa bio parfumé aux herbes fraîches et émulsion d'agrumes bio.</p>
+                            <button class="btn btn-outline-dark w-100 mt-3 fw-bold">Commander</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-0 card-hover">
+                        <div class="position-relative overflow-hidden">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS1IxtsBne3h7CuzEW_hQ8l-OCqJrv_lYvCFmKEFPxIw&s=10" class="card-img-top card-img-height" alt="Dessert Chocolat">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                <h5 class="card-title fw-bold mb-0">Dôme au Chocolat</h5>
+                                <span class="text-warning fw-bold fs-5">12.00 €</span>
+                            </div>
+                            <p class="card-text text-muted flex-grow-1">Chocolat noir intense Grand Cru, cœur coulant au caramel au beurre salé et éclats de noisettes du Piémont.</p>
+                            <button class="btn btn-outline-dark w-100 mt-3 fw-bold">Commander</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="apropos" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80" alt="Notre Restaurant" class="img-fluid rounded-4 shadow-lg w-100 image-zoom-effect">
+                </div>
+                <div class="col-lg-6">
+                    <span class="text-warning fw-bold text-uppercase fs-6">Notre Histoire</span>
+                    <h2 class="display-5 fw-bold font-title mt-2 mb-4">L'Art de la Table depuis 2012</h2>
+                    <p class="lead text-muted mb-4">Né d’une passion commune pour le voyage et la haute gastronomie, Gourmet Voyage vous invite à une table chaleureuse où chaque assiette raconte une aventure.</p>
+                    <p class="text-muted mb-4">Nos chefs parcourent le monde pour dénicher des épices rares et des techniques traditionnelles afin de les réinventer avec une élégance moderne. Chez nous, manger est bien plus qu'un besoin : c'est une expédition sensorielle unique.</p>
+                    <div class="row text-center mt-4">
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning mb-0">14+</h3>
+                            <small class="text-muted">Ans d'expérience</small>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning mb-0">30+</h3>
+                            <small class="text-muted">Plats uniques</small>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning mb-0">100%</h3>
+                            <small class="text-muted">Fait maison</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Section Destinations (Travel Agency Grid) -->
+    <section id="destinations" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title font-title">Destinations de Rêve</h2>
+                <p class="text-muted">Les origines géographiques inspirant nos plus grands menus de saison.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Destination 1 -->
+                <div class="col-md-4">
+                    <div class="destination-card position-relative rounded-4 overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" class="w-100 img-fluid" alt="La Toscane">
+                        <div class="destination-overlay d-flex flex-column justify-content-end p-4 text-white">
+                            <h4 class="fw-bold">La Toscane, Italie</h4>
+                            <p class="small mb-2">Des collines d'oliviers aux vignobles du Chianti, la simplicité à l'italienne.</p>
+                            <a href="#" class="text-warning fw-bold text-decoration-none">Découvrir le menu Toscan →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 2 -->
+                <div class="col-md-4">
+                    <div class="destination-card position-relative rounded-4 overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=600&q=80" class="w-100 img-fluid" alt="Okinawa, Japon">
+                        <div class="destination-overlay d-flex flex-column justify-content-end p-4 text-white">
+                            <h4 class="fw-bold">Okinawa, Japon</h4>
+                            <p class="small mb-2">Une alimentation saine et des rituels culinaires ancestraux pour la longévité.</p>
+                            <a href="#" class="text-warning fw-bold text-decoration-none">Découvrir le menu Zen →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 3 -->
+                <div class="col-md-4">
+                    <div class="destination-card position-relative rounded-4 overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=600&q=80" class="w-100 img-fluid" alt="Santorin, Grèce">
+                        <div class="destination-overlay d-flex flex-column justify-content-end p-4 text-white">
+                            <h4 class="fw-bold">Santorin, Grèce</h4>
+                            <p class="small mb-2">La fraîcheur de la Méditerranée avec des saveurs d'agrumes et de feta.</p>
+                            <a href="#" class="text-warning fw-bold text-decoration-none">Découvrir le menu Égéen →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Section Voyages (Bootstrap Accordion Component) -->
+    <section id="formules" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <h2 class="display-6 fw-bold font-title mb-4">Nos Circuits & Formules Dégustation</h2>
+                    <p class="text-muted mb-4">Parce qu’un bon repas s’accompagne d’un voyage de l'esprit, nous proposons des packs uniques alliant haute cuisine et expériences d'évasion.</p>
+                    
+                    <!-- Accordion Bootstrap -->
+                    <div class="accordion" id="travelAccordion">
+                        <div class="accordion-item shadow-sm border-0 mb-3 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button fw-bold text-dark bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    <i class="fa-solid fa-plane-departure me-2 text-warning"></i> Formule "Évasion Méditerranéenne"
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#travelAccordion">
+                                <div class="accordion-body text-muted">
+                                    Ce forfait comprend un menu complet 4 services inspiré de l'Italie et de la Grèce, une dégustation de 3 vins régionaux et une session de cuisine privée avec notre Chef.
+                                    <div class="mt-3"><a href="#" class="btn btn-sm btn-dark">Voir les détails</a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item shadow-sm border-0 mb-3 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed fw-bold text-dark bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    <i class="fa-solid fa-map-location-dot me-2 text-warning"></i> Formule "Expédition Route de la Soie"
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#travelAccordion">
+                                <div class="accordion-body text-muted">
+                                    Découvrez des épices d'Asie centrale avec un menu d'exception 5 services, des rituels de thé traditionnels de chine, et un carnet de recettes exclusives offert.
+                                    <div class="mt-3"><a href="#" class="btn btn-sm btn-dark">Voir les détails</a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item shadow-sm border-0 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed fw-bold text-dark bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    <i class="fa-solid fa-umbrella-beach me-2 text-warning"></i> Formule "Escapade Île d'Okinawa"
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#travelAccordion">
+                                <div class="accordion-body text-muted">
+                                    Un voyage sain et détoxifiant. Menu diététique à base de poisson cru, algues nori haut de gamme et thé vert Matcha d'exception importé en direct.
+                                    <div class="mt-3"><a href="#" class="btn btn-sm btn-dark">Voir les détails</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Expériences de voyage" class="img-fluid rounded-4 shadow-lg w-100">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Section Contact -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="section-title font-title">Une Table, Une Destination ? Contactez-nous !</h2>
+                    <p class="text-muted">Réservez votre table ou planifiez votre prochaine expérience culinaire dès aujourd'hui.</p>
+                </div>
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow p-4 p-md-5 rounded-4">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label fw-bold small text-uppercase text-secondary">Nom Complet</label>
+                                    <input type="text" class="form-control form-control-lg bg-light border-0 fs-6" id="name" placeholder="Votre nom" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label fw-bold small text-uppercase text-secondary">Adresse Électronique</label>
+                                    <input type="email" class="form-control form-control-lg bg-light border-0 fs-6" id="email" placeholder="nom@exemple.com" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="destination" class="form-label fw-bold small text-uppercase text-secondary">Destination ou Formule d'Intérêt</label>
+                                    <select class="form-select form-control-lg bg-light border-0 fs-6" id="destination">
+                                        <option selected disabled>Choisir une option...</option>
+                                        <option>Restaurant: Table Standard</option>
+                                        <option>Formule: Évasion Méditerranéenne</option>
+                                        <option>Formule: Expédition Route de la Soie</option>
+                                        <option>Formule: Escapade Île d'Okinawa</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label fw-bold small text-uppercase text-secondary">Votre Message</label>
+                                    <textarea class="form-control bg-light border-0 fs-6" id="message" rows="4" placeholder="Écrivez vos exigences ou allergies alimentaires..." required></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-warning btn-lg w-100 fw-bold text-uppercase py-3 shadow">Envoyer ma Demande</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4 text-center text-md-start">
+                    <h5 class="fw-bold font-title text-warning mb-3">Gourmet Voyage</h5>
+                    <p class="text-muted small">Allier le plaisir culinaire et l’aventure d'un voyage à travers le monde.</p>
+                    <p class="text-muted small"><i class="fa-solid fa-map-pin me-2 text-warning"></i> Rue du Goût, Tunis, Tunisie</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <h5 class="fw-bold font-title text-warning mb-3">Heures d'ouverture</h5>
+                    <p class="text-muted small mb-1">Mardi - Dimanche : 12h00 - 23h30</p>
+                    <p class="text-muted small">Lundi : Fermé</p>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <h5 class="fw-bold font-title text-warning mb-3">Suivez l'Aventure</h5>
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3 mb-3">
+                        <a href="#" class="social-icon-link"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon-link"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon-link"><i class="fa-brands fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center text-muted small">
+                <p class="mb-0">&copy; 2026 Gourmet Voyage. Tous droits réservés. Réalisé avec passion.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
