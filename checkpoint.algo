@@ -1,0 +1,39 @@
+Algorithm Analyze_Sentence
+Variables
+    c : Character
+    length : Integer
+    word_count : Integer
+    vowel_count : Integer
+
+Begin
+    length := 0
+    word_count := 0
+    vowel_count := 0
+
+    Read(c)
+
+    If c <> '.' Then
+        word_count := 1
+    EndIf
+
+    While c <> '.' Do
+        length := length + 1
+
+        If c = 'a' Or c = 'e' Or c = 'i' Or c = 'o' Or c = 'u' Or c = 'y' Or
+           c = 'A' Or c = 'E' Or c = 'I' Or c = 'O' Or c = 'U' Or c = 'Y' Then
+            vowel_count := vowel_count + 1
+        EndIf
+
+        If c = ' ' Then
+            word_count := word_count + 1
+        EndIf
+
+        Read(c)
+    EndWhile
+
+    length := length + 1
+
+    Write("Sentence length: ", length)
+    Write("Number of words: ", word_count)
+    Write("Number of vowels: ", vowel_count)
+End
